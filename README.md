@@ -12,6 +12,8 @@ Everything above is **mock data**, made up for the demo. None of it is anyone's 
 
 ## What to do
 
+First, download this repo (green Code button > Download ZIP) and unzip it. Then:
+
 1. **Get your data.** Each app emails you a download link a few minutes after you ask.
    - Claude: claude.ai > Settings > Privacy > Export data
    - ChatGPT: chatgpt.com > Settings > Data controls > Export data
