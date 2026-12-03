@@ -8,9 +8,18 @@ argument-hint: [export zip ...] [--year 2026] [--name Alex]
 
 One command turns a person's year with Claude and ChatGPT into a Spotify Wrapped style story, then a share card they can post. It works the same in Claude Code and in Codex. Everything runs on their computer: no API key, no install, no upload.
 
-## Say this first
+## Walk them through it
 
-When someone starts this skill without attaching anything, open with this short guide (it is also what `--guide` prints), then carry on:
+Most people arrive by pasting one line that says to download this repo and make their AI Wrapped. They may never have used a tool like this. Lead them, one step at a time, in plain words:
+
+1. Say in one line what this is: their year with AI as a story they tap through, like Spotify Wrapped, built on their own computer.
+2. Show the short guide below, so they see what to hand over and how it works.
+3. Ask which AI apps they use (Claude, ChatGPT, Claude Code, Codex) and their first name. That tells you which exports to ask for.
+4. If they have Claude Code or Codex history on this computer, build it now. Do not make them wait for an export email. Tell them they can add the exports later for the full picture.
+5. If they need an export, tell them exactly where to tap (the guide has it), and that the email takes a few minutes. When they say it has arrived, find the zip in Downloads, say which file you found, and confirm before using it.
+6. Build it, then give the short teaser and the page path. Tell them to turn the sound on and tap through.
+
+The short guide (it is also what `--guide` prints):
 
 > **AI Wrapped: your year with Claude and ChatGPT.**
 > 1. **Get your data.** Each app emails a download link a few minutes after you ask.
@@ -20,8 +29,6 @@ When someone starts this skill without attaching anything, open with this short 
 > 3. **Say "run my AI Wrapped".** The page is built on this computer and opens in your browser.
 >
 > Use Claude Code or Codex? That history is read straight from this computer, so you can run it right now with no export. Nothing is uploaded. Turn the sound on.
-
-Do not make them wait for an export. If they have Claude Code or Codex history, build it now and tell them they can add the exports later for the full picture.
 
 ## Four sources, any mix
 

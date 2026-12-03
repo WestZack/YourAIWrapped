@@ -50,6 +50,7 @@ AI Wrapped: your year with Claude and ChatGPT, as a story you can tap through.
   2. Hand over the zip. Drop it into this chat, or leave it in your Downloads folder.
   3. Say "run my AI Wrapped". The page is built on this computer and opens in your browser.
 
+  Use Claude Code on the web? The Claude email also links claude_code_cloud-000.zip. Hand that over too.
   Use Claude Code or Codex? That history is read straight from this computer, no export needed.
   Nothing is uploaded. Turn the sound on.
 `;

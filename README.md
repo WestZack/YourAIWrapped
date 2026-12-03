@@ -10,26 +10,36 @@ It runs on your own computer. Nothing is uploaded.
 
 Everything above is **mock data**, made up for the demo. None of it is anyone's real numbers. Open `examples/demo.html` to tap through it yourself.
 
-## What to do
+## Quick start: paste one line
 
-First, download this repo (green Code button > Download ZIP) and unzip it. Then:
+You need [Claude Code](https://claude.com/claude-code) or Codex, the versions that can run things on your computer. The regular Claude and ChatGPT chat apps cannot run it, but they are where your data comes from.
 
-1. **Get your data.** Each app emails you a download link a few minutes after you ask.
-   - Claude: claude.ai > Settings > Privacy > Export data
-   - ChatGPT: chatgpt.com > Settings > Data controls > Export data
-   - Use Claude Code on the web? The Claude email also links `claude_code_cloud-000.zip`. Hand that over too.
-   - Another AI (Gemini, Grok, Copilot)? Not read yet. Claude, ChatGPT and Codex are.
-2. **Hand over the zip.** Open Claude Code or Codex in this folder and drop the zip into the chat (or leave it in Downloads).
-3. **Say "run my AI Wrapped".** The page is built on your computer and opens in your browser. Turn the sound on.
-
-Use Claude Code or Codex already? That history is read straight from your computer, so you can skip step 1 and run it right now.
-
-## Paste this into Claude Code or Codex
+Open Claude Code or Codex and paste this:
 
 ```
-Download https://github.com/WestZack/YourAIWrapped and run my AI Wrapped: read its SKILL.md and follow it.
-My exports are in my Downloads folder. My name is ____.
+Download https://github.com/WestZack/YourAIWrapped and walk me through making my AI Wrapped. Read its SKILL.md and follow it.
 ```
+
+That is all you need. It then:
+
+1. Tells you what AI Wrapped is and shows you a short guide.
+2. Asks which AI apps you use and your first name.
+3. Tells you exactly where to tap to get your data from Claude or ChatGPT, if you need it.
+4. Builds your Wrapped on your computer and opens it in your browser. Turn the sound on.
+
+Already use Claude Code or Codex? Your history is on your computer, so it can build yours straight away with no export.
+
+## Where to get your data
+
+Each app emails you a download link a few minutes after you ask.
+
+- **Claude:** claude.ai > Settings > Privacy > Export data
+- **ChatGPT:** chatgpt.com > Settings > Data controls > Export data
+- **Claude Code on the web:** the Claude email also links `claude_code_cloud-000.zip`. Hand that over too.
+- **Claude Code and Codex on your computer:** nothing to export.
+- **Another AI (Gemini, Grok, Copilot):** not read yet.
+
+Leave the zip in your Downloads folder, or drop it into the chat, and say "run my AI Wrapped".
 
 ## Or run it yourself
 
