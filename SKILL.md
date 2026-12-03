@@ -73,7 +73,7 @@ The Claude export email links several files. `conversations-000.zip` is the Clau
 
 Cover, prompts sent (count-up), first prompt of the year, days active as twelve little calendars, a guess-the-hours quiz, hours with AI, the split between their AI tools (Claude Code, ChatGPT, Claude app, Codex) with a "Team Claude or Team ChatGPT" line, top model as a holographic card that flips, top five models, top projects, a slide each for Claude app chats and ChatGPT chats, top skills, tools, genres, languages, the prompting clock, biggest day, the receipts, the bill they did not pay, top percent, AI personality, and the share card in four colors.
 
-Slides without data are skipped. A chat-only Wrapped has no skills, tools, languages, value or top-percent slides, because exports do not carry that data.
+Slides without data are skipped. A chat-only Wrapped has no skills, tools, languages or value slides, because exports do not carry that data. The top-percent slide shows for everyone.
 
 Controls: tap right to go forward, left to go back, hold to pause. Arrow keys, space, `p` and `m` work on desktop. `?mute=1` starts muted. `?demo=1` plays sample data, which is handy for filming without showing real numbers.
 
@@ -95,7 +95,7 @@ Controls: tap right to go forward, left to go back, hold to pause. Arrow keys, s
 
 - Hours are wall-clock time with AI working or being prompted, gaps over 10 minutes cut, overlapping sessions counted once.
 - Value is list price per model times token counts from Claude Code and Codex. Chat exports add nothing to it. It is not what a subscriber paid, and the slide says so.
-- Top percent is a log-normal fit to Anthropic's published Claude Code figure (about $13 per active day on average, under $30 for 90% of users). An estimate, and the footnote says so.
+- Top percent ranks every user by prompts per week. The average comes from published ChatGPT totals (about 25 prompts a week per user); how spread out light and heavy users are is an assumption. An estimate, and the footnote says so. Claude Code users also get a second line, a log-normal fit to Anthropic's published Claude Code cost figures.
 - Neither export format is published. If a real export reads as zero chats, compare its `conversations.json` with `chat-export.mjs`.
 
 ## Credit
