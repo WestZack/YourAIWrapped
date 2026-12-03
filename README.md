@@ -27,7 +27,7 @@ Use Claude Code or Codex already? That history is read straight from your comput
 ## Paste this into Claude Code or Codex
 
 ```
-Download https://github.com/WestZack/ai-wrapped and run my AI Wrapped: read its SKILL.md and follow it.
+Download https://github.com/WestZack/YourAIWrapped and run my AI Wrapped: read its SKILL.md and follow it.
 My exports are in my Downloads folder. My name is ____.
 ```
 
